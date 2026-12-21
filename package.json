@@ -1,0 +1,39 @@
+{
+  "name": "stealthified",
+  "version": "1.0.0",
+  "description": "Official zero-dependency Node.js SDK for the Stealthified AI Humanizer & Built-In GPTZero Detection API (https://stealthified.com)",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "keywords": [
+    "stealthified",
+    "ai-humanizer",
+    "ai-humanizer-api",
+    "gptzero",
+    "gptzero-api",
+    "ai-detector",
+    "ai-detection",
+    "text-humanizer"
+  ],
+  "homepage": "https://stealthified.com/ai-humanizer-api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BernathYoni/stealthified-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BernathYoni/stealthified-sdk/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/sdk.test.mjs"
+  }
+}
